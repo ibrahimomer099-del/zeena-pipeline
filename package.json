@@ -1,0 +1,17 @@
+{
+  "name": "sundus-ingest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds the Sundus catalogue: fetches product data, mirrors images, writes JSON the app reads.",
+  "scripts": {
+    "ingest": "node src/index.js",
+    "serve": "node src/serve.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
